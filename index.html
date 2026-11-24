@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>AMSSolver</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="frontend/style.css" rel="stylesheet">
+        <script src="frontend/app.js" defer></script>
+    </head>
+    <body>
+        <h2>Sudoku Solver</h2>
+        <p>This is a didactical project, definetly not a good one, but hey!
+            <br>That's the best i can do! </p>
+        
+        <!-- Tab Navigation -->
+        <div class="tabs">
+            <button class="tab-btn active" onclick="checkValidity()">Solve</button>
+            <br>
+            Move: 
+            <button class="tab-btn" onclick="previus_move()">Back</button>
+            <button class="tab-btn" onclick="stop_execution()">Stop</button>
+            <button class="tab-btn" onclick="next_move()">Next</button>
+        </div>
+
+        <!-- Interactive Sudoku Tab -->
+        <div id="sudoku-tab" class="tab-content active">
+        <div id="sudoku-board"></div>
+        <div class="controls">
+            <button onclick="check_sudoku()">Check Solution</button>
+            <button onclick="reset_sudoku()">Reset</button>
+        </div>
+            <p id="status-message"></p>
+        </div>
+
+        <div id="other-tab" class="tab-content" style="display:none;">
+            <p>Other page content goes here.</p>
+        </div>
+        
+
+
+    </body>
+</html>

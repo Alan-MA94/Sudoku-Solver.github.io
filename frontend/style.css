@@ -1,0 +1,43 @@
+/* Tab visibility */
+.tab-content { margin-top: 20px; }
+
+/* 9x9 Sudoku Board */
+#sudoku-board {
+  display: grid;
+  grid-template-columns: repeat(9, 40px);
+  grid-template-rows: repeat(9, 40px);
+  width: fit-content;
+  border: 3px solid #222;
+}
+
+.cell {
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  font-size: 18px;
+  border: 1px solid #bbb;
+  box-sizing: border-box;
+  outline: none;
+}
+
+/* Highlight active cell */
+.cell:focus { background-color: #e3f2fd; }
+
+/* Lock pre-filled starting clues */
+.cell.prefilled {
+  background-color: #f0f0f0;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Thicker vertical borders after columns 3 and 6 */
+.cell:nth-child(3n) { border-right: 3px solid #222; }
+.cell:nth-child(9n) { border-right: 1px solid #bbb; } /* Reset outer right edge */
+
+/* Thicker horizontal borders after rows 3 and 6 */
+.cell:nth-child(n+19):nth-child(-n+27),
+.cell:nth-child(n+46):nth-child(-n+54) {
+  border-bottom: 3px solid #222;
+}
+
+.controls { margin-top: 15px; }
